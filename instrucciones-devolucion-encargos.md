@@ -1,6 +1,6 @@
 # Devolución automática de encargos: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 7 · kit 20261201-6d6282a.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 7 · kit 20261202-70c815c.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma** y compra a **Hefame**. La persona quiere que un robot devuelva solo, cada día laborable, los encargos que llegaron y nadie vino a recoger, antes de que pase el plazo de devolución. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
 
@@ -19,7 +19,7 @@ Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma*
    - Si `Farmacia-IA` ya existía, **no sobrescribas**:
      - `config/` y `exportaciones/`;
      - `estados-whatsapp/perfil/`, `estados-whatsapp/bloqueos.json`, `estados-whatsapp/festivos.txt` y las fichas de `estados-whatsapp/diseno/fichas/` que no empiecen por `ejemplo-`;
-     - `devolucion-encargos/no_devolver.txt` y `devolucion-encargos/festivos.txt`.
+     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
    - Todo lo demás se sustituye por la versión nueva. Las carpetas que no vienen en el kit (`devolucion-encargos/datos/`, `logs/`, `sesion/`, `calibracion/`…) se quedan como están.
 3. Comprueba que existen:
    - `Farmacia-IA/CLAUDE.md`
