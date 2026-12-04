@@ -1,6 +1,6 @@
 # Tus genéricos (cuadro de genéricos): instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 8 · kit 20261203-583ce4c.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 8 · kit 20261204-00ddbbb.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona quiere ver, en una página sencilla, cuánto genérico vende: qué parte de sus cajas de medicamento financiado es genérico, cuánta es marca que tiene genérico y cuánta marca sin genérico. Un robot saca las ventas de 12 meses de Nixfarma (solo lee, no graba nada) y Claude Code hace la página. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
 
