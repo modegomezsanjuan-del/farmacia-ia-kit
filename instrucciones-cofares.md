@@ -14,7 +14,7 @@ Quien te habla no es informático: explica cada paso en español claro, sin tecn
 
 ## Paso 2 · Descargar el kit
 
-1. El kit (`Farmacia-IA.zip`) solo se descarga desde la plataforma del curso. Pide a la persona que lo descargue: en la lección de este módulo en Hotmart, debajo del vídeo, en la pestaña **Materiales**, el archivo `Farmacia-IA.zip` (botón «Descarga»). Es lo único que hace ella en este paso: espera a que te diga que ya está.
+1. El kit (`Farmacia-IA.zip`) solo se descarga desde la plataforma del curso. Pide a la persona que lo descargue: en Hotmart, debajo del vídeo de la lección «Devuelve solos los encargos que no se venden» del módulo 7, en la pestaña **Materiales**, el archivo `Farmacia-IA.zip` (botón «Descarga»). Es el mismo kit en todas las lecciones con vídeo: la de Cofares todavía no tiene vídeo y por eso no enseña los materiales. Es lo único que hace ella en este paso: espera a que te diga que ya está.
    - Búscalo en su carpeta de Descargas (PowerShell: `(New-Object -ComObject Shell.Application).NameSpace('shell:Downloads').Self.Path`): el `Farmacia-IA*.zip` más reciente. Si no está, pregúntale dónde lo ha guardado.
    - Si no tiene acceso a la lección o no encuentra el archivo, **para**: que se lo pida a quien le dio el curso.
 2. Descomprímelo en una carpeta temporal nueva y copia su carpeta `Farmacia-IA` a Documentos, **archivo por archivo, encima de la que haya**. Nunca borres la carpeta ni ninguna subcarpeta antes de copiar.
