@@ -1,6 +1,6 @@
 # Cofares en solo lectura: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 7 (si trabajas con Cofares) · kit 20261204-374d354.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 7 (si trabajas con Cofares) · kit 20261207-2c88a92.
 
 Estás en el ordenador de una oficina de farmacia en España que compra a **Cofares**. La persona quiere que Claude Code pueda consultar su área privada de Cofares sin abrir ninguna ventana y **solo mirando**: albaranes, faltas, pedidos, devoluciones, precios, facturas (solo la lista) e indicadores de compra. No hace pedidos ni devoluciones.
 
