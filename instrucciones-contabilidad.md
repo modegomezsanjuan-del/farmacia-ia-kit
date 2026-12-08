@@ -1,6 +1,6 @@
 # Contabilidad al céntimo: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 4 · kit 20261208-a8fe331.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 4 · kit 20261208-be7ff96.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona quiere tener la contabilidad de compras controlada sin hacer nada a mano. Un programa junta las facturas que llegan por correo, el Excel donde apunta sus facturas (el suyo, como lo lleve; si no lleva ninguno, se le da una plantilla), los albaranes de las webs de Hefame y Cofares y la lista de albaranes que exporta de Nixfarma. Dos veces al día lo cuadra todo y deja en el Escritorio una página, «Facturas y albaranes», que dice qué hay que hacer, y un Excel de respaldo, «Contabilidad <año>.xlsx», con todos los importes.
 
