@@ -7,6 +7,7 @@ Aquí solo están las instrucciones que sigue Claude Code. El kit (`Farmacia-IA.
 | Archivo | Módulo |
 |---|---|
 | [`instrucciones-estados-whatsapp.md`](instrucciones-estados-whatsapp.md) | 1 · Estados de WhatsApp automáticos |
+| [`instrucciones-contabilidad.md`](instrucciones-contabilidad.md) | 4 · Contabilidad al céntimo |
 | [`instrucciones-devolucion-encargos.md`](instrucciones-devolucion-encargos.md) | 7 · Devolución automática de encargos |
 | [`instrucciones-cofares.md`](instrucciones-cofares.md) | 7 · Si trabajas con Cofares: tu área privada en solo lectura (beta) |
 | [`instrucciones-cuadro-genericos.md`](instrucciones-cuadro-genericos.md) | 8 · Tus genéricos en una página |
