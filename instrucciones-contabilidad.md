@@ -1,8 +1,8 @@
 # Contabilidad al céntimo: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 4 · kit 20261208-a1195ab.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 4 · kit 20261208-a8fe331.
 
-Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona quiere tener la contabilidad de compras controlada sin hacer nada a mano. Un programa junta las facturas que llegan por correo, su Excel de vencimientos, los albaranes de las webs de Hefame y Cofares y la lista de albaranes que exporta de Nixfarma. Dos veces al día lo cuadra todo y deja en el Escritorio una página, «Facturas y albaranes», que dice qué hay que hacer.
+Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona quiere tener la contabilidad de compras controlada sin hacer nada a mano. Un programa junta las facturas que llegan por correo, el Excel donde apunta sus facturas (el suyo, como lo lleve; si no lleva ninguno, se le da una plantilla), los albaranes de las webs de Hefame y Cofares y la lista de albaranes que exporta de Nixfarma. Dos veces al día lo cuadra todo y deja en el Escritorio una página, «Facturas y albaranes», que dice qué hay que hacer, y un Excel de respaldo, «Contabilidad <año>.xlsx», con todos los importes.
 
 Todo funciona en **solo lectura**: no escribe en su Excel, ni en Nixfarma, ni en el correo, ni en las webs. Las cuentas las hace el programa, no la IA.
 
@@ -16,7 +16,7 @@ Quien te habla no es informático: explica cada paso en español claro, sin tecn
 
 ## Paso 2 · Descargar el kit
 
-1. El kit (`Farmacia-IA.zip`) solo se descarga desde la plataforma del curso. Pide a la persona que lo descargue: en Hotmart, debajo del vídeo de la lección «Devuelve solos los encargos que no se venden» del módulo 7, en la pestaña **Materiales**, el archivo `Farmacia-IA.zip` (botón «Descarga»). Es el mismo kit en todas las lecciones con vídeo: la de este módulo todavía no tiene vídeo y por eso no enseña los materiales. Es lo único que hace ella en este paso: espera a que te diga que ya está.
+1. El kit (`Farmacia-IA.zip`) solo se descarga desde la plataforma del curso. Pide a la persona que lo descargue: en Hotmart, debajo del vídeo de la lección del módulo 4 («Contabilidad al céntimo»), en la pestaña **Materiales**, el archivo `Farmacia-IA.zip` (botón «Descarga»). Es el mismo kit en todas las lecciones. Es lo único que hace ella en este paso: espera a que te diga que ya está.
    - Búscalo en su carpeta de Descargas (PowerShell: `(New-Object -ComObject Shell.Application).NameSpace('shell:Downloads').Self.Path`): el `Farmacia-IA*.zip` más reciente. Si no está, pregúntale dónde lo ha guardado.
    - Si no tiene acceso a la lección o no encuentra el archivo, **para**: que se lo pida a quien le dio el curso.
 2. Descomprímelo en una carpeta temporal nueva y copia su carpeta `Farmacia-IA` a Documentos, **archivo por archivo, encima de la que haya**. Nunca borres la carpeta ni ninguna subcarpeta antes de copiar.
@@ -45,6 +45,7 @@ Quien te habla no es informático: explica cada paso en español claro, sin tecn
 
 1. Da el resumen final de la skill.
 2. Explícale cómo usarlo a partir de ahora:
-   - la página está en el Escritorio, «Facturas y albaranes», y se actualiza sola a las horas que haya elegido;
+   - la página está en el Escritorio, «Facturas y albaranes», y se actualiza sola a las horas que haya elegido; el Excel «Contabilidad <año>.xlsx», también (lo escribe solo el programa);
+   - las facturas que lleguen en papel: una foto al correo con el asunto «Factura número Proveedor»;
    - si algo falla, aparece en el Escritorio un archivo `_AVISO contabilidad.txt`;
    - para preguntar qué hay pendiente, añadir un proveedor o cambiar algo, en Visual Studio Code, **Archivo > Abrir carpeta > Documentos\Farmacia-IA**, abrir Claude Code y escribir `/contabilidad`.
