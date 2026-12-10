@@ -1,8 +1,8 @@
 # Estados de WhatsApp automáticos para la farmacia: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 1 · kit 20261208-be7ff96.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 1 · kit 20261210-f67f0b0.
 
-Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona acaba de instalar Visual Studio Code y Claude Code, y quiere que su farmacia publique sola en el Estado de WhatsApp los productos de parafarmacia sin rotación. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
+Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona ya tiene instalados Visual Studio Code y Claude Code (módulo 0 del curso), y quiere que su farmacia publique sola en el Estado de WhatsApp los productos de parafarmacia sin rotación. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
 
 ## Paso 1 · Comprobaciones
 

@@ -1,6 +1,6 @@
 # Contabilidad al céntimo: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 4 · kit 20261208-be7ff96.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 2 · kit 20261210-f67f0b0.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona quiere tener la contabilidad de compras controlada sin hacer nada a mano. Un programa junta las facturas que llegan por correo, el Excel donde apunta sus facturas (el suyo, como lo lleve; si no lleva ninguno, se le da una plantilla), los albaranes de las webs de Hefame y Cofares y la lista de albaranes que exporta de Nixfarma. Dos veces al día lo cuadra todo y deja en el Escritorio una página, «Facturas y albaranes», que dice qué hay que hacer, y un Excel de respaldo, «Contabilidad <año>.xlsx», con todos los importes.
 
@@ -16,7 +16,7 @@ Quien te habla no es informático: explica cada paso en español claro, sin tecn
 
 ## Paso 2 · Descargar el kit
 
-1. El kit (`Farmacia-IA.zip`) solo se descarga desde la plataforma del curso. Pide a la persona que lo descargue: en Hotmart, debajo del vídeo de la lección del módulo 4 («Contabilidad al céntimo»), en la pestaña **Materiales**, el archivo `Farmacia-IA.zip` (botón «Descarga»). Es el mismo kit en todas las lecciones. Es lo único que hace ella en este paso: espera a que te diga que ya está.
+1. El kit (`Farmacia-IA.zip`) solo se descarga desde la plataforma del curso. Pide a la persona que lo descargue: en Hotmart, debajo del vídeo de la lección del módulo 2 («Contabilidad al céntimo»), en la pestaña **Materiales**, el archivo `Farmacia-IA.zip` (botón «Descarga»). Es el mismo kit en todas las lecciones. Es lo único que hace ella en este paso: espera a que te diga que ya está.
    - Búscalo en su carpeta de Descargas (PowerShell: `(New-Object -ComObject Shell.Application).NameSpace('shell:Downloads').Self.Path`): el `Farmacia-IA*.zip` más reciente. Si no está, pregúntale dónde lo ha guardado.
    - Si no tiene acceso a la lección o no encuentra el archivo, **para**: que se lo pida a quien le dio el curso.
 2. Descomprímelo en una carpeta temporal nueva y copia su carpeta `Farmacia-IA` a Documentos, **archivo por archivo, encima de la que haya**. Nunca borres la carpeta ni ninguna subcarpeta antes de copiar.

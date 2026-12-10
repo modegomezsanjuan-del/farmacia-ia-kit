@@ -1,6 +1,6 @@
 # Devolución automática de encargos: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 7 · kit 20261208-be7ff96.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 3 · kit 20261210-f67f0b0.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma** y compra a **Hefame**. La persona quiere que un robot devuelva solo, cada día laborable, los encargos que llegaron y nadie vino a recoger, antes de que pase el plazo de devolución. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
 
@@ -8,7 +8,7 @@ Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma*
 
 1. Comprueba que el ordenador es Windows 10 u 11 y que tiene Microsoft Edge. Si no, **para** y díselo.
 2. La carpeta de trabajo es `Farmacia-IA` dentro de **Documentos**: la ruta real es `[Environment]::GetFolderPath('MyDocuments')` (puede estar en OneDrive).
-3. Si `Farmacia-IA` ya existe (por ejemplo, del módulo 1), **no borres nada**: es una actualización. Lo dices y sigues en el paso 2.
+3. Si `Farmacia-IA` ya existe (por ejemplo, de otro módulo), **no borres nada**: es una actualización. Lo dices y sigues en el paso 2.
 
 ## Paso 2 · Descargar el kit
 

@@ -1,6 +1,6 @@
 # Automatización mensual de caducidades: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo «Automatización mensual de caducidades» · kit 20261208-be7ff96.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 5 · kit 20261210-f67f0b0.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona quiere que no se le olvide nunca revisar las caducidades. El primer día laborable de cada mes, un robot entra en Nixfarma y saca **todo lo que tiene stock y caduca en los próximos 2 meses** (y lo ya caducado). Lo deja como una devolución por caducidad **sin confirmar** e imprime la hoja para que el equipo la revise en la estantería. El robot nunca confirma la devolución ni cambia el stock: eso lo hace la persona.
 
