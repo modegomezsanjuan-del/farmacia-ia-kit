@@ -1,6 +1,6 @@
 # Devolución automática de encargos: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 3 · kit 20261223-2323fe6.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 3 · kit 20261223-3ba47e4.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma** y compra a **Hefame**, a **Cofares** o a los dos. La persona quiere que un robot devuelva solo, cada día laborable, los encargos que llegaron y nadie vino a recoger, antes de que pase el plazo de devolución. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
 
