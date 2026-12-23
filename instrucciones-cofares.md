@@ -44,5 +44,5 @@ Quien te habla no es informático: explica cada paso en español claro, sin tecn
 1. Da el resumen final de la skill.
 2. Explícale cómo usarlo a partir de ahora: en Visual Studio Code, **Archivo > Abrir carpeta > Documentos\Farmacia-IA**, abrir Claude Code y preguntar en lenguaje normal; por ejemplo, «¿qué albaranes de Cofares me han llegado esta semana?» o «¿cómo van mis devoluciones de Cofares?».
 3. Recuérdale dos cosas:
-   - es una versión **beta** que solo mira;
+   - estas consultas **solo miran**: no piden, no devuelven y no cambian nada;
    - si algo falla porque Cofares ha cambiado su web, basta con pedirte que lo arregles.

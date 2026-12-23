@@ -11,7 +11,7 @@ Antes de cualquier módulo hace falta el **módulo 0** del curso: Visual Studio 
 | [`instrucciones-estados-whatsapp.md`](instrucciones-estados-whatsapp.md) | 1 · Estados de WhatsApp automáticos |
 | [`instrucciones-contabilidad.md`](instrucciones-contabilidad.md) | 2 · Contabilidad al céntimo |
 | [`instrucciones-devolucion-encargos.md`](instrucciones-devolucion-encargos.md) | 3 · Devolución automática de encargos |
-| [`instrucciones-cofares.md`](instrucciones-cofares.md) | 3 · Si trabajas con Cofares: tu área privada en solo lectura (beta) |
+| [`instrucciones-cofares.md`](instrucciones-cofares.md) | 3 · Si trabajas con Cofares: tu área privada en solo lectura |
 | [`instrucciones-cuadro-genericos.md`](instrucciones-cuadro-genericos.md) | 4 · Tus genéricos en una página |
 | [`instrucciones-caducidades.md`](instrucciones-caducidades.md) | 5 · Automatización mensual de caducidades |
 
