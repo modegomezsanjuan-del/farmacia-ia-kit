@@ -1,6 +1,6 @@
 # Tus genéricos (cuadro de genéricos): instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 4 · kit 20261222-57a1ede.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 4 · kit 20261223-2323fe6.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona quiere ver, en una página sencilla, cuánto genérico vende: qué parte de sus cajas de medicamento financiado es genérico, cuánta es marca que tiene genérico y cuánta marca sin genérico. Un robot saca las ventas de 12 meses de Nixfarma (solo lee, no graba nada) y Claude Code hace la página. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
 
@@ -19,7 +19,7 @@ Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma*
    - Si `Farmacia-IA` ya existía, **no sobrescribas**:
      - `config/` y `exportaciones/`;
      - `estados-whatsapp/perfil/`, `estados-whatsapp/bloqueos.json`, `estados-whatsapp/festivos.txt` y las fichas de `estados-whatsapp/diseno/fichas/` que no empiecen por `ejemplo-`;
-     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
+     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/codigos_cofares.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
    - Todo lo demás se sustituye por la versión nueva. Las carpetas que no vienen en el kit (`cuadro-genericos/datos/`, `devolucion-encargos/datos/`, `logs/`, `sesion/`, `calibracion/`…) se quedan como están.
 3. Comprueba que existen:
    - `Farmacia-IA/CLAUDE.md`

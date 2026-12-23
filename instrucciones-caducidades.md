@@ -1,6 +1,6 @@
 # Automatización mensual de caducidades: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 5 · kit 20261222-57a1ede.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 5 · kit 20261223-2323fe6.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona quiere que no se le olvide nunca revisar las caducidades. El primer día laborable de cada mes, un robot entra en Nixfarma y saca **todo lo que tiene stock y caduca en los próximos 2 meses** (y lo ya caducado). Lo deja como una devolución por caducidad **sin confirmar** e imprime la hoja para que el equipo la revise en la estantería. El robot nunca confirma la devolución ni cambia el stock: eso lo hace la persona.
 
@@ -21,7 +21,7 @@ Quien te habla no es informático: explica cada paso en español claro, sin tecn
    - Si `Farmacia-IA` ya existía, **no sobrescribas**:
      - `config/` (incluye sus reglas de facturas, `config/reglas/`, y sus aclaraciones) y `exportaciones/`;
      - `estados-whatsapp/perfil/`, `estados-whatsapp/bloqueos.json`, `estados-whatsapp/festivos.txt` y las fichas de `estados-whatsapp/diseno/fichas/` que no empiecen por `ejemplo-`;
-     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
+     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/codigos_cofares.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
    - Todo lo demás se sustituye por la versión nueva. Las carpetas que no vienen en el kit (`caducidades/datos/`, `contabilidad/datos/`, `devolucion-encargos/datos/`, `logs/`…) se quedan como están.
 3. Comprueba que existen:
    - `Farmacia-IA/CLAUDE.md`

@@ -1,6 +1,6 @@
 # Estados de WhatsApp automáticos para la farmacia: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 1 · kit 20261222-57a1ede.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 1 · kit 20261223-2323fe6.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona ya tiene instalados Visual Studio Code y Claude Code (módulo 0 del curso), y quiere que su farmacia publique sola en el Estado de WhatsApp los productos de parafarmacia sin rotación. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
 
@@ -16,7 +16,7 @@ Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma*
    - Búscalo en su carpeta de Descargas (PowerShell: `(New-Object -ComObject Shell.Application).NameSpace('shell:Downloads').Self.Path`): el `Farmacia-IA*.zip` más reciente. Si no está, pregúntale dónde lo ha guardado.
    - Si no tiene acceso a la lección o no encuentra el archivo, **para**: que se lo pida a quien le dio el curso.
 2. Descomprímelo en una carpeta temporal nueva y copia su carpeta `Farmacia-IA` a Documentos.
-   - Si `Farmacia-IA` ya existía, **no sobrescribas** `config/`, `exportaciones/`, `estados-whatsapp/perfil/`, `estados-whatsapp/bloqueos.json`, `estados-whatsapp/festivos.txt` ni las fichas de `estados-whatsapp/diseno/fichas/` que no empiecen por `ejemplo-`. Tampoco `devolucion-encargos/no_devolver.txt` ni `devolucion-encargos/festivos.txt`, si ya existen.
+   - Si `Farmacia-IA` ya existía, **no sobrescribas** `config/`, `exportaciones/`, `estados-whatsapp/perfil/`, `estados-whatsapp/bloqueos.json`, `estados-whatsapp/festivos.txt` ni las fichas de `estados-whatsapp/diseno/fichas/` que no empiecen por `ejemplo-`. Tampoco `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/codigos_cofares.txt` ni `devolucion-encargos/festivos.txt`, si ya existen.
    - Todo lo demás se sustituye por la versión nueva. Copia archivo por archivo, sin borrar antes ninguna carpeta: las que no vienen en el kit se quedan como están.
 3. Comprueba que existen:
    - `Farmacia-IA/CLAUDE.md`

@@ -1,6 +1,6 @@
 # Cofares en solo lectura: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 3 (si trabajas con Cofares) · kit 20261222-57a1ede.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 3 (si trabajas con Cofares) · kit 20261223-2323fe6.
 
 Estás en el ordenador de una oficina de farmacia en España que compra a **Cofares**. La persona quiere que Claude Code pueda consultar su área privada de Cofares sin abrir ninguna ventana y **solo mirando**: albaranes, faltas, pedidos, devoluciones, precios, facturas (solo la lista) e indicadores de compra. No hace pedidos ni devoluciones.
 
@@ -21,7 +21,7 @@ Quien te habla no es informático: explica cada paso en español claro, sin tecn
    - Si `Farmacia-IA` ya existía, **no sobrescribas**:
      - `config/` y `exportaciones/`;
      - `estados-whatsapp/perfil/`, `estados-whatsapp/bloqueos.json`, `estados-whatsapp/festivos.txt` y las fichas de `estados-whatsapp/diseno/fichas/` que no empiecen por `ejemplo-`;
-     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
+     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/codigos_cofares.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
    - Todo lo demás se sustituye por la versión nueva. Las carpetas que no vienen en el kit (`mayoristas/sesion/`, `mayoristas/datos/`, `mayoristas/lib/`…) se quedan como están.
 3. Comprueba que existen:
    - `Farmacia-IA/CLAUDE.md`

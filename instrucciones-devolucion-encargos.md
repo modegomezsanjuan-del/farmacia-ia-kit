@@ -1,8 +1,8 @@
 # Devolución automática de encargos: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 3 · kit 20261222-57a1ede.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 3 · kit 20261223-2323fe6.
 
-Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma** y compra a **Hefame**. La persona quiere que un robot devuelva solo, cada día laborable, los encargos que llegaron y nadie vino a recoger, antes de que pase el plazo de devolución. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
+Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma** y compra a **Hefame**, a **Cofares** o a los dos. La persona quiere que un robot devuelva solo, cada día laborable, los encargos que llegaron y nadie vino a recoger, antes de que pase el plazo de devolución. Quien te habla no es informático: explica cada paso en español claro, sin tecnicismos, **antes** de hacerlo. Ejecuta los pasos en orden y no te saltes ninguno.
 
 ## Paso 1 · Comprobaciones
 
@@ -19,7 +19,7 @@ Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma*
    - Si `Farmacia-IA` ya existía, **no sobrescribas**:
      - `config/` y `exportaciones/`;
      - `estados-whatsapp/perfil/`, `estados-whatsapp/bloqueos.json`, `estados-whatsapp/festivos.txt` y las fichas de `estados-whatsapp/diseno/fichas/` que no empiecen por `ejemplo-`;
-     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
+     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/codigos_cofares.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
    - Todo lo demás se sustituye por la versión nueva. Las carpetas que no vienen en el kit (`devolucion-encargos/datos/`, `logs/`, `sesion/`, `calibracion/`…) se quedan como están.
 3. Comprueba que existen:
    - `Farmacia-IA/CLAUDE.md`
@@ -33,8 +33,8 @@ Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma*
 
 1. Lee `Farmacia-IA/CLAUDE.md`: son las reglas de trabajo y mandan sobre todo lo demás.
 2. Lee `Farmacia-IA/.claude/skills/devolucion-encargos/SKILL.md` y síguela **desde el Paso 1 hasta el Paso 6**, trabajando dentro de la carpeta `Farmacia-IA`, con la persona delante. Los pasos que necesitan a la persona son:
-   - la configuración (hora, días, importe, copias, código de Hefame en Nixfarma y comunidad autónoma);
-   - entrar en la web de Hefame y, si quiere, guardar su usuario en el Administrador de credenciales de Windows, siempre en una ventana aparte y **nunca en el chat**;
+   - la configuración (hora, días, importe, copias, a qué proveedor compra y su código en Nixfarma, y comunidad autónoma);
+   - entrar en la web de su proveedor (Hefame y Cofares) y, si quiere, guardar su usuario en el Administrador de credenciales de Windows, siempre en una ventana aparte y **nunca en el chat**;
    - tener **Nixfarma abierto y maximizado** para calibrarlo, darte el código de un producto que tenga en stock y no tocar el ratón ni el teclado mientras se calibra;
    - revisar el ensayo;
    - confirmar la activación.

@@ -1,6 +1,6 @@
 # Contabilidad al céntimo: instalación
 
-Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 2 · kit 20261222-57a1ede.
+Instrucciones para Claude Code. Curso «Farmacia en piloto automático» · módulo 2 · kit 20261223-2323fe6.
 
 Estás en el ordenador de una oficina de farmacia en España que usa **Nixfarma**. La persona quiere tener la contabilidad de compras controlada sin hacer nada a mano. Un programa junta las facturas que llegan por correo, el Excel donde apunta sus facturas (el suyo, como lo lleve; si no lleva ninguno, se le da una plantilla), los albaranes de las webs de Hefame y Cofares y la lista de albaranes que exporta de Nixfarma. Dos veces al día lo cuadra todo y deja en el Escritorio una página, «Facturas y albaranes», que dice qué hay que hacer, y un Excel de respaldo, «Contabilidad <año>.xlsx», con todos los importes.
 
@@ -23,7 +23,7 @@ Quien te habla no es informático: explica cada paso en español claro, sin tecn
    - Si `Farmacia-IA` ya existía, **no sobrescribas**:
      - `config/` (incluye sus reglas de facturas, `config/reglas/`, y sus aclaraciones) y `exportaciones/`;
      - `estados-whatsapp/perfil/`, `estados-whatsapp/bloqueos.json`, `estados-whatsapp/festivos.txt` y las fichas de `estados-whatsapp/diseno/fichas/` que no empiecen por `ejemplo-`;
-     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
+     - `devolucion-encargos/no_devolver.txt`, `devolucion-encargos/codigos_cofares.txt`, `devolucion-encargos/no_encargar.txt`, `devolucion-encargos/encargar_puntual.txt` y `devolucion-encargos/festivos.txt`.
    - Todo lo demás se sustituye por la versión nueva. Las carpetas que no vienen en el kit (`contabilidad/datos/`, `contabilidad/lib/`, `mayoristas/datos/`, `mayoristas/sesion/`, `logs/`…) se quedan como están.
 3. Comprueba que existen:
    - `Farmacia-IA/CLAUDE.md`
